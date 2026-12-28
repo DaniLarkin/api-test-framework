@@ -6,6 +6,10 @@ them to development teams.
 
 ![CI](../../actions/workflows/ci.yml/badge.svg)
 
+![Demo](docs/demo.gif)
+
+*Demo of the project running. Full-quality video: [docs/demo.mp4](docs/demo.mp4)*
+
 ```
 26 passed, 2 xfailed in 0.9s
 XFAIL test_update_rejects_empty_title    - BUG-001: PATCH accepts an empty title
